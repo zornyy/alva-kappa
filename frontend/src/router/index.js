@@ -16,6 +16,23 @@ const router = createRouter({
       component: () => import('../views/SecondPage.vue'),
     },
     {
+      path: '/store',
+      name: 'Store',
+      component: () => import('../views/StorePage.vue'),
+    },
+    {
+      path: '/login',
+      name: 'Login',
+      component: () => import('../views/LoginPage.vue'),
+      meta: { hideLayout: true }
+    },
+    {
+      path: '/register',
+      name: 'Register',
+      component: () => import('../views/RegisterPage.vue'),
+      meta: { hideLayout: true }
+    },
+    {
       path: '/:pathMatch(.*)*',
       name: 'not-found',
       component: () => import('../views/PageNotFound.vue'),

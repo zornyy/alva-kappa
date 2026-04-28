@@ -1,7 +1,8 @@
 export const localesEN = {
     nav: {
         main: 'Home',
-        second: 'Store'
+        second: 'About',
+        store: 'Store'
     },
     home: {
         page: 'Main page',
@@ -18,6 +19,27 @@ export const localesEN = {
         store_click: 'Click here',
         counter: 'Count',
         double_counter: 'Double Count'
+    },
+    profile: {
+        view: 'My Profile',
+        settings: 'Settings',
+        logout: 'Logout'
+    },
+    auth: {
+        login: 'Sign In',
+        register: 'Sign Up',
+        email: 'Email',
+        password: 'Password',
+        name: 'Full Name',
+        submit: 'Submit',
+        noAccount: "Don't have an account? ",
+        haveAccount: 'Already have an account? '
+    },
+    cart: {
+        title: 'My Shopping Cart',
+        empty: 'Your cart is empty',
+        total: 'Total',
+        checkout: 'Proceed to Checkout'
     },
     footer: {
         header: 'Copyright',

@@ -15,8 +15,8 @@ export default {
   },
   LANGUAGES: {
     EN: 'EN',
-    EL: 'GR'
+    /* EL: 'GR' */
   },
-  AVAILABLE_LANGUAGES: ['en', 'el'],
+  AVAILABLE_LANGUAGES: ['en'/* , 'el' */],
   AVAILABLE_COLORS: ['none', 'primary', 'secondary', 'accent', 'info', 'success', 'warning', 'error'],
 }
