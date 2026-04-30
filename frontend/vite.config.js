@@ -8,7 +8,7 @@ import Sitemap from 'vite-plugin-sitemap'
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/',
+  base: '/alva-kappa/',
   server: {
     port: 5173,
     open: true,
